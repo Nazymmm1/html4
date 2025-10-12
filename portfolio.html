@@ -20,7 +20,12 @@
     <header>
       <nav class="navbar navbar-expand-lg">
         <div class="container">
-          <a class="navbar-brand fw-bold" href="#">🌸 My Portfolio</a>
+          <a class="navbar-brand fw-bold text-success" href="#">
+            🌸 My Portfolio~
+            <img src="images/leaf.png" id="leaf1" alt="leaf">
+            <img src="images/leaf.png" id="leaf2" alt="leaf">
+          </a>
+          
           <button 
             class="navbar-toggler" 
             type="button" 
@@ -37,19 +42,30 @@
               <li class="nav-item">
                 <a class="nav-link" href="fav_season.html">Favourite Season</a>
               </li>
+              <li class="nav-item">
+                <a class="nav-link" href="contacts.html">Contact us</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="registration.html">Sign up</a>
+              </li>
             </ul>
           </div>
         </div>
       </nav>
     </header>
 
-    <!-- Main Content -->
+    
     <main>
+      <img src="images/goldfish.png" class="fish" style="top: 100px; left: 0;">
+      <img src="images/goldfish.png" class="fish" style="top: 150px; left: -100px;">
+      <img src="images/goldfish.png" class="fish" style="top: 200px; left: -200px;">
+      <img src="images/goldfish.png" class="fish" style="top: 250px; left: -300px;">
       <h2 class="mb-4">My Projects</h2>
+      
       <div class="projects">
         <!-- Project 1 -->
         <div class="card shadow">
-          <img src="charity.jpg" class="card-img-top" alt="Charity Project">
+          <img src="images/charity.jpg" class="card-img-top" alt="Charity Project">
           <div class="card-body">
             <h5 class="card-title">Charity</h5>
             <p class="card-text">
@@ -62,7 +78,7 @@
 
         <!-- Project 2 -->
         <div class="card shadow">
-          <img src="employee.jpg" class="card-img-top" alt="Employee Project">
+          <img src="images/employee.jpg" class="card-img-top" alt="Employee Project">
           <div class="card-body">
             <h5 class="card-title">Employee System</h5>
             <p class="card-text">
@@ -71,10 +87,10 @@
             <button class="btn btn-outline-dark">Know more</button>
           </div>
         </div>
-
+        
         <!-- Project 3 -->
         <div class="card shadow">
-          <img src="library.jpg" class="card-img-top" alt="Library Project">
+          <img src="images/library.jpg" class="card-img-top" alt="Library Project">
           <div class="card-body">
             <h5 class="card-title">Library System</h5>
             <p class="card-text">
@@ -85,7 +101,7 @@
         </div>
       </div>
     </main>
-
+  
     <!-- Sidebar -->
     <aside>
       <div class="p-3 bg-light rounded shadow">
@@ -103,9 +119,9 @@
         </ul>
       </div>
     </aside>
-
+    
     <!-- Footer -->
-    <footer class="bg-dark text-white text-center py-3">
+    <footer class="bg-info text-white text-center py-3">
       © 2025 My Portfolio | Designed with ❤️ and Bootstrap
     </footer>
 
